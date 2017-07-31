@@ -3,6 +3,7 @@
 (1)主题首页默认竞买页，竞买页有四个tab，分别切换不同的fragment
 
 ![](https://github.com/ljxx/twomainactivitydemo/blob/master/app/src/main/pic/one.png)
+
 (2)切换购物商城页，购物商城页游四个tab，分别切换不同的fragment
 
 ![](https://github.com/ljxx/twomainactivitydemo/blob/master/app/src/main/pic/two.png)
